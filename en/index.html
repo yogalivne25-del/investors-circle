@@ -592,8 +592,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="/about/">About</a></li>
         <li><a href="#tlv">Why Tel Aviv</a></li>
         <li><a href="#process">Process</a></li>
-        <li><a href="/projects/">Projects</a></li>
-        <li><a href="#results">Deals</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
       <div style="display:flex;align-items:center">
@@ -613,8 +611,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a href="/about/" onclick="closeMobileMenu()">About</a>
   <a href="#tlv" onclick="closeMobileMenu()">Why Tel Aviv</a>
   <a href="#process" onclick="closeMobileMenu()">Process</a>
-  <a href="/projects/" onclick="closeMobileMenu()">Projects</a>
-  <a href="#results" onclick="closeMobileMenu()">Deals</a>
   <a href="#faq" onclick="closeMobileMenu()">FAQ</a>
 </div>
 
@@ -898,43 +894,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
-<!-- RESULTS -->
-<section class="results" id="results">
-  <div class="container">
-    <span class="label" style="display:block;text-align:center">Our Track Record</span>
-    <h2>Real properties, real numbers.<br><em class="gold">This is how we work with every client.</em></h2>
-    <div class="results__grid">
-      <div class="results__card fade-up">
-        <span class="results__card-tag">SOLD</span>
-        <p class="results__address">Yehoshua Ben Nun, TLV</p>
-        <div class="results__row"><span>Conversion</span><span>2-room → 3-room</span></div>
-        <div class="results__row"><span>Purchase price</span><span>₪2.52M</span></div>
-        <div class="results__row"><span>Renovation cost</span><span>~₪350K</span></div>
-        <div class="results__row"><span>Sale price</span><span>₪4.4M</span></div>
-        <div class="results__row"><span>Holding period</span><span>24 months</span></div>
-      </div>
-      <div class="results__card fade-up">
-        <span class="results__card-tag">IN PROGRESS</span>
-        <p class="results__address">Shimon HaTarsi, TLV</p>
-        <div class="results__row"><span>Type</span><span>Urban Renewal</span></div>
-        <div class="results__row"><span>Purchase price</span><span>₪1.7M</span></div>
-        <div class="results__row"><span>Conversion</span><span>2-room → 3-room</span></div>
-        <div class="results__row"><span>Potential</span><span>Demolish & Rebuild</span></div>
-        <div class="results__row"><span>Horizon</span><span>Medium–Long Term</span></div>
-      </div>
-      <div class="results__card fade-up">
-        <span class="results__card-tag">RENTED</span>
-        <p class="results__address">HaKlir St., TLV</p>
-        <div class="results__row"><span>Conversion</span><span>Studio → 2.5-room</span></div>
-        <div class="results__row"><span>Purchase price</span><span>₪2.2M</span></div>
-        <div class="results__row"><span>Monthly rent</span><span>₪8,200</span></div>
-        <div class="results__row"><span>Annual yield</span><span class="gold">4%</span></div>
-        <div class="results__row"><span>Outlook</span><span>Urban Renewal</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- WHY NOW -->
 <section style="background:var(--glass);padding:96px 0;border-top:1px solid var(--border)">
   <div class="container">
@@ -1158,6 +1117,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <option>Just exploring for now</option>
           </select>
         </div>
+        <div class="form__row">
+          <div class="form__group">
+            <label class="form__label">Your Time Zone</label>
+            <select name="timezone" class="form__select" required>
+              <option value="" disabled selected>Select time zone</option>
+              <option>GMT (UK)</option>
+              <option>CET (France & Western Europe)</option>
+              <option>EST (US East Coast)</option>
+              <option>PST (US West Coast)</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label class="form__label">Best Time to Talk</label>
+            <select name="best_time" class="form__select" required>
+              <option value="" disabled selected>Select a time</option>
+              <option>Morning (your time)</option>
+              <option>Afternoon (your time)</option>
+              <option>Evening (your time)</option>
+              <option>Flexible, anytime</option>
+            </select>
+          </div>
+        </div>
         <button type="submit" class="form__submit">Send →</button>
         <p class="form__note">Your details remain strictly with us.</p>
       </form>
@@ -1176,7 +1158,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="/about/">About</a></li>
         <li><a href="#tlv">Why TLV</a></li>
         <li><a href="#process">Process</a></li>
-        <li><a href="#results">Deals</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <p class="footer__copy">© 2025 The Investor's Circle TLV</p>
