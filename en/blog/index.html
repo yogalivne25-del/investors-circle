@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1762373898383777');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1762373898383777&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — The Investor's Circle TLV</title>
+  <meta name="description" content="Insights, analysis, and guides on the Tel Aviv real estate market, from experts who live inside it." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --white: #FFFFFF; --offwhite: #F8F7F4; --glass: #EEF5FB;
+      --navy: #0D1B2A; --gold: #B8963E; --gold2: #D4AE58;
+      --grey: #6B7280; --grey2: #9CA3AF;
+      --border: rgba(184,150,62,0.15); --border2: rgba(13,27,42,0.08);
+      --shadow: 0 4px 40px rgba(13,27,42,0.08); --shadow2: 0 2px 16px rgba(13,27,42,0.05);
+    }
+    html { scroll-behavior: smooth; }
+    body { background: var(--white); color: var(--navy); font-family: 'Inter', sans-serif; font-weight: 400; line-height: 1.7; }
+    h1,h2,h3,h4 { font-family: 'Inter', sans-serif; font-weight: 600; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 32px; }
+    .gold { color: var(--gold); }
+
+    nav {
+      background: rgba(255,255,255,0.96); backdrop-filter: blur(16px);
+      padding: 18px 0; border-bottom: 1px solid var(--border2);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav__inner { display: flex; align-items: center; justify-content: space-between; }
+    .nav__logo { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 17px; color: var(--navy); text-decoration: none; }
+    .nav__logo span { color: var(--gold); }
+    .nav__back { font-size: 12px; letter-spacing: 1px; color: var(--grey); text-decoration: none; transition: color 0.3s; }
+    .nav__back:hover { color: var(--gold); }
+
+    .blog-hero {
+      padding: 80px 0 64px;
+      background: var(--offwhite);
+      border-bottom: 1px solid var(--border2);
+      text-align: center;
+    }
+    .label { display: block; font-size: 11px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+    .blog-hero h1 { font-size: clamp(32px,4vw,56px); margin-bottom: 16px; }
+    .blog-hero p { font-size: 16px; color: var(--grey); max-width: 520px; margin: 0 auto; }
+
+    .blog-grid {
+      padding: 80px 0;
+    }
+    .blog-grid__inner { display: grid; grid-template-columns: 2fr 1fr; gap: 64px; }
+
+    /* FEATURED POST */
+    .post-featured {
+      border: 1px solid var(--border2);
+      background: var(--white);
+      overflow: hidden;
+      box-shadow: var(--shadow2);
+      transition: box-shadow 0.3s;
+      text-decoration: none; color: inherit; display: block;
+    }
+    .post-featured:hover { box-shadow: var(--shadow); }
+    .post-featured__img {
+      width: 100%; height: 320px; object-fit: cover;
+      display: block;
+    }
+    .post-featured__body { padding: 40px; }
+    .post-tag {
+      display: inline-block;
+      font-size: 10px; font-weight: 600; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--gold);
+      border: 1px solid var(--border); padding: 4px 12px;
+      margin-bottom: 16px;
+    }
+    .post-featured__body h2 { font-size: 26px; margin-bottom: 14px; line-height: 1.3; }
+    .post-featured__body p { font-size: 15px; color: var(--grey); line-height: 1.8; margin-bottom: 24px; }
+    .post-meta { font-size: 12px; color: var(--grey2); letter-spacing: 1px; }
+    .post-meta span { color: var(--gold); }
+
+    /* POST LIST */
+    .posts-list { display: flex; flex-direction: column; gap: 1px; background: var(--border2); }
+    .post-card {
+      background: var(--white); padding: 28px 24px;
+      text-decoration: none; color: inherit;
+      display: block; transition: background 0.3s;
+      border-left: 3px solid transparent;
+    }
+    .post-card:hover { background: var(--glass); border-left-color: var(--gold); }
+    .post-card .post-tag { margin-bottom: 10px; }
+    .post-card h3 { font-size: 17px; margin-bottom: 8px; line-height: 1.4; }
+    .post-card p { font-size: 13px; color: var(--grey); margin-bottom: 12px; }
+    .post-card .post-meta { font-size: 11px; }
+
+    /* SIDEBAR */
+    .sidebar { position: sticky; top: 90px; }
+    .sidebar__section { margin-bottom: 40px; }
+    .sidebar__title {
+      font-size: 11px; font-weight: 500; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--gold); margin-bottom: 20px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--border);
+    }
+    .sidebar__cta {
+      background: var(--navy); padding: 32px;
+      text-align: center; color: var(--white);
+    }
+    .sidebar__cta h3 { font-size: 18px; margin-bottom: 10px; }
+    .sidebar__cta p { font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 20px; }
+    .sidebar__cta a {
+      display: block; padding: 12px; background: var(--gold);
+      color: var(--white); text-decoration: none;
+      font-size: 12px; font-weight: 500; letter-spacing: 2px;
+      text-align: center; transition: background 0.3s;
+    }
+    .sidebar__cta a:hover { background: var(--gold2); }
+    .sidebar__topics { list-style: none; }
+    .sidebar__topics li {
+      border-bottom: 1px solid var(--border2);
+    }
+    .sidebar__topics a {
+      display: flex; justify-content: space-between;
+      padding: 12px 0; font-size: 14px; color: var(--navy);
+      text-decoration: none; transition: color 0.3s;
+    }
+    .sidebar__topics a:hover { color: var(--gold); }
+    .sidebar__topics a span { color: var(--grey2); font-size: 12px; }
+
+    footer {
+      padding: 40px 0; background: var(--navy);
+      border-top: 3px solid var(--gold); margin-top: 80px;
+    }
+    .footer__inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer__logo { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 16px; color: var(--white); }
+    .footer__logo span { color: var(--gold); }
+    .footer__copy { font-size: 12px; color: rgba(255,255,255,0.3); }
+
+    @media (max-width: 860px) {
+      .blog-grid__inner { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="nav__inner">
+      <a href="/en/" class="nav__logo">The Investor's <span>Circle</span> TLV</a>
+      <a href="/en/" class="nav__back">← Back to Site</a>
+    </div>
+  </div>
+</nav>
+
+<header class="blog-hero">
+  <div class="container">
+    <span class="label">Insights · Analysis · Guides</span>
+    <h1>Real Estate <em class="gold" style="font-style:normal">Investment Blog</em></h1>
+    <p>Deep insights into the Tel Aviv real estate market, from experts who live inside it every day.</p>
+  </div>
+</header>
+
+<section class="blog-grid">
+  <div class="container">
+    <div class="blog-grid__inner">
+
+      <div>
+        <!-- FEATURED -->
+        <a href="/en/blog/why-tel-aviv-real-estate.html" class="post-featured">
+          <img class="post-featured__img" src="https://images.unsplash.com/photo-1544015759-237f2a4d2579?w=800&q=80" alt="Tel Aviv from above" />
+          <div class="post-featured__body">
+            <span class="post-tag">Market Analysis</span>
+            <h2>Why Tel Aviv Real Estate Is Still Israel's Best Investment, Even in 2025</h2>
+            <p>Climbing prices, demand that never stops, a light rail redrawing the map. A deep analysis of everything that's made Tel Aviv Israel's biggest investment magnet.</p>
+            <p class="post-meta"><span>Market Analysis</span> · January 15, 2025 · 8 min read</p>
+          </div>
+        </a>
+
+        <div style="height:2px;background:var(--border);margin:48px 0;"></div>
+
+        <!-- POST LIST -->
+        <div class="posts-list">
+          <a href="/en/blog/off-market-deals.html" class="post-card">
+            <span class="post-tag">Strategy</span>
+            <h3>Off-Market Deals in Tel Aviv: Why the Right Network Beats Any Search</h3>
+            <p>How the right network brings you deals before they ever reach the market.</p>
+            <p class="post-meta"><span>Strategy</span> · June 2026 · 7 min read</p>
+          </a>
+          <a href="/en/blog/florentin-investment-guide.html" class="post-card">
+            <span class="post-tag">Neighborhood Guide</span>
+            <h3>Florentin 2026: The Full Investor's Guide to a Neighborhood in Transition</h3>
+            <p>Prices, yields, and planned projects in one of Tel Aviv's fastest-changing areas.</p>
+            <p class="post-meta"><span>Neighborhood Guide</span> · June 2026 · 8 min read</p>
+          </a>
+          <a href="/en/blog/mortgage-guide.html" class="post-card">
+            <span class="post-tag">Financing</span>
+            <h3>Mortgages for Investors in Tel Aviv 2026: Everything to Know Before You Sign</h3>
+            <p>Terms, rates, and what to know before financing an investment property.</p>
+            <p class="post-meta"><span>Financing</span> · June 2026 · 7 min read</p>
+          </a>
+          <a href="/en/blog/light-rail-effect.html" class="post-card">
+            <span class="post-tag">Urban Development</span>
+            <h3>The Light Rail and Rising Property Values: Which Neighborhoods Gain the Most?</h3>
+            <p>A data-driven look at which Tel Aviv neighborhoods stand to gain the most from the light rail.</p>
+            <p class="post-meta"><span>Urban Development</span> · June 2026 · 8 min read</p>
+          </a>
+          <a href="/en/blog/due-diligence-checklist.html" class="post-card">
+            <span class="post-tag">Guide</span>
+            <h3>27 Checks Before Buying a Property in Tel Aviv: The Full Checklist</h3>
+            <p>The full due diligence checklist we run on every property before a client signs.</p>
+            <p class="post-meta"><span>Guide</span> · June 2026 · 9 min read</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar__cta">
+          <h3>Got a million to invest?</h3>
+          <p>Let's talk. A first consultation with no commitment.</p>
+          <a href="/en/#contact">Request a Private Consultation</a>
+        </div>
+
+        <div style="height:32px"></div>
+
+        <div class="sidebar__section">
+          <p class="sidebar__title">Topics</p>
+          <ul class="sidebar__topics">
+            <li><a href="/en/blog/why-tel-aviv-real-estate.html">Market Analysis <span>1</span></a></li>
+            <li><a href="/en/blog/florentin-investment-guide.html">Neighborhood Guides <span>1</span></a></li>
+            <li><a href="/en/blog/off-market-deals.html">Investment Strategy <span>1</span></a></li>
+            <li><a href="/en/blog/mortgage-guide.html">Financing & Mortgages <span>1</span></a></li>
+            <li><a href="/en/blog/light-rail-effect.html">Urban Development <span>1</span></a></li>
+            <li><a href="#" style="opacity:0.4;pointer-events:none">International Investors <span>Soon</span></a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar__section">
+          <p class="sidebar__title">Current Data</p>
+          <div style="background:var(--offwhite);padding:24px;border:1px solid var(--border2)">
+            <div style="margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--border2)">
+              <p style="font-size:11px;letter-spacing:1px;color:var(--grey);margin-bottom:4px">Average price/sqm, Tel Aviv</p>
+              <p style="font-size:24px;font-family:'Inter',sans-serif;font-weight:600;color:var(--navy)">₪39,400</p>
+            </div>
+            <div style="margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--border2)">
+              <p style="font-size:11px;letter-spacing:1px;color:var(--grey);margin-bottom:4px">Annual growth</p>
+              <p style="font-size:24px;font-family:'Inter',sans-serif;font-weight:600;color:var(--gold)">+8.3%</p>
+            </div>
+            <div>
+              <p style="font-size:11px;letter-spacing:1px;color:var(--grey);margin-bottom:4px">Average rental yield</p>
+              <p style="font-size:24px;font-family:'Inter',sans-serif;font-weight:600;color:var(--navy)">4.2%</p>
+            </div>
+            <p style="font-size:11px;color:var(--grey2);margin-top:16px">January 2025 data</p>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer__inner">
+      <p class="footer__logo">The Investor's <span>Circle</span> TLV</p>
+      <p class="footer__copy">© 2025 · All rights reserved</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
